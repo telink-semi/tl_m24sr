@@ -46,7 +46,7 @@
 /* NFC IO specific config parameters */
 #define NFC_IO_STATUS_SUCCESS      (uint16_t) 0x0000
 #define NFC_IO_ERROR_TIMEOUT       (uint16_t) 0x0011
-#define NFC_IO_TRIALS              (uint32_t) 1 /* In case M24SR will reply ACK failed allow to perform retry */
+#define NFC_IO_TRIALS              (uint32_t) 100 /* In case M24SR will reply ACK failed allow to perform retry */
     
 /* Status and error code -----------------------------------------------------*/   
 #define M24SR_ACTION_COMPLETED     (uint16_t) 0x9000

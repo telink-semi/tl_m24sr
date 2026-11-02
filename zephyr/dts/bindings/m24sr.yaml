@@ -1,0 +1,27 @@
+#
+# Copyright (c) 2026 Telink Semiconductor
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+# M24SRxx-y driver .dts node description
+#
+
+description: Dynamic NFC/RFID tag IC, NFC Forum Type 4
+compatible: "m24sr"
+
+properties:
+  i2c-bus:
+    type: phandle
+    required: true
+  dis-port:
+    type: phandle
+    required: true
+  dis-port-pin:
+    type: int
+    required: true
+  gpo-port:
+    type: phandle
+    required: true
+  gpo-port-pin:
+    type: int
+    required: true
